@@ -6,7 +6,7 @@ import type { ConfigContext, ExpoConfig } from 'expo/config';
 // restrição da chave do Maps são cadastrados com ele.
 const IDENTIDADE = {
   nome: 'Mutira',
-  slug: 'econexa-mobile',
+  slug: 'mutira',
   id: 'br.com.mutira',
   scheme: 'mutira',
 };
